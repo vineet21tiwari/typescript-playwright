@@ -300,3 +300,5 @@ finalPayableFee = courseFee - discount;
 console.log(`Course Receipt\n-------------------\nCourse Title: ${course_Title}\nEnrollment ID: ${enrollmentID}\nCourse Fee: Rs. ${courseFee}\nDiscount: Rs. ${discount}\nFinal Payable Fee: Rs. ${finalPayableFee}`);
 
 
+/* git remote set-url origin https://github.com/raselanan/typescript-playwright.git
+git push --set-upstream origin rasel-dev */
