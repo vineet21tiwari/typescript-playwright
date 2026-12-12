@@ -38,3 +38,9 @@ const updatedSalaries = eligibleSalaries.map((salary)=>{
 });
 // map ----> newArray = [24000,]
 console.log("Upated salary after tax increment : ", updatedSalaries);
+
+const finalSalaries = updatedSalaries.map((salary)=>{
+    return salary - salary*0.10;
+})
+console.log("Final Salary : ", finalSalaries)
+
