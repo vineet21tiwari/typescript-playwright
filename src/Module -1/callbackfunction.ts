@@ -36,6 +36,9 @@ const subtract = (a: number , b :  number)=>{
 const multiply = (a: number , b :  number)=>{
     return a * b;
 }
+const multiplyThree = (a: number , b :  number, c : number)=>{
+    return a * b*c;
+}
 const divide = (a: number , b :  number)=>{
     return a / b;
 }
@@ -57,6 +60,7 @@ calculate(20,10,add);
 calculate(20,10,subtract);
 calculate(20,10,multiply);
 calculate(20,10,divide);
+let result = multiplyThree(10,20,30)
 
 
 
