@@ -9,17 +9,30 @@
 
 // execute(greet)
 
-const loadDashboard = (): void=>{
+const loadDashboard = (username: string): void=>{
     console.log("Dashboard loaded")
+    console.log(`Welcome ${username}`)
 }
 
-const login = (callback: ()=> void): void=>{
+const login = (onSuccess: (username: string)=> void, onfailure: (error : string)=> void): void=>{
     console.log("Login started")
 
     setTimeout(()=>{
-        console.log("Login Successful");
-        callback();
-    },5000)
+        const username: string = "Vineet"
+        const isLoginSuccessful: boolean = false;
+
+        if(isLoginSuccessful){
+            console.log("Login successful")
+            onSuccess(username);
+        }
+        else{
+            onfailure("InvalidCredentials")
+        }
+    },5000);
+}
+const handleError = (error : string): void =>{
+    console.log("Login falied", error)
 }
 
-login(loadDashboard)
+
+login(loadDashboard,handleError);
