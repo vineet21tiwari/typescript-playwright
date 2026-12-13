@@ -39,4 +39,16 @@ else {
         console.log("Odd number is 25 or greater");
     }
 }
+// Write a TypeScript program that takes the student's marks in three subjects: Mathematics, Science, and English. Each subject is out of 100.
+// Requirements:
+// 1. Take all three marks from the user.
+// 2. Calculate total marks out of 300.
+// 3. Calculate the percentage.
+// 4. Use if/else if/else to assign a grade based on the percentage:
+// Percentage	Grade
+// 90–100%	        A+
+// 75–below 90%	    A
+// 60–below 75%	    B
+// 40–below 60%	    C
+// Below 40%	    F
 //# sourceMappingURL=compariosnOperator.js.map
